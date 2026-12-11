@@ -63,6 +63,7 @@ label {
     width: $w-inp-sm;
     border-radius: $w-br;
     -moz-appearance: textfield;
+    appearance: textfield;
     box-sizing: border-box;
 
     &:not([data-has-caret]) {
