@@ -102,7 +102,8 @@ function getEl<tEl = HTMLElement>(id: string) {
 //
 
 function init() {
-    // Web app download button
+    // Web app download button and caching
+    window.navigator.serviceWorker?.register('/cache.js');
     let installEvent: { prompt: () => {} } | null = null;
     INPUTS.download.onclick = () => installEvent?.prompt();
     window.addEventListener('beforeinstallprompt', e => {
