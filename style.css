@@ -204,18 +204,8 @@ label {
   top: 0.75rem;
   right: 1rem;
 }
-.download::after {
-  content: "";
-  display: inline-block;
-  width: 1.25rem;
-  height: 1.25rem;
-  margin-left: 0.25rem;
-  vertical-align: -0.125rem;
-  background-image: url(./icons/download.svg);
-  background-size: cover;
-}
 
-@media (display-mode: standalone) {
+@media not (display-mode: browser) {
   #appbar,
   .download {
     display: none !important;
