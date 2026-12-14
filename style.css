@@ -205,6 +205,11 @@ label {
   right: 1rem;
 }
 
+@media (display-mode: browser) {
+  .app {
+    translate: -50% calc(-50% + 3.5rem);
+  }
+}
 @media not (display-mode: browser) {
   #appbar,
   .download {
