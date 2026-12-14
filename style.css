@@ -27,6 +27,12 @@ label {
   font-family: "Roboto Mono", monospace;
 }
 
+* {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
 .app {
   position: fixed;
   top: calc(50% - 1rem);
@@ -198,11 +204,16 @@ label {
 .predicted > :nth-child(2n) {
   padding-left: 1rem;
 }
+.predicted span {
+  -webkit-user-select: all;
+     -moz-user-select: all;
+          user-select: all;
+}
 
 .download {
   position: fixed;
   top: 0.75rem;
-  right: 1rem;
+  right: 1.5rem;
 }
 
 @media (display-mode: browser) {

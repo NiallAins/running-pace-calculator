@@ -48,6 +48,10 @@ label {
     font-family: $f-family;
 }
 
+* {
+    user-select: none;
+}
+
 .app {
     position: fixed;
     top: calc(50% - $w-pad-lg);
@@ -248,12 +252,16 @@ label {
     & > :nth-child(2n) {
         padding-left: $w-pad-lg;
     }
+
+    span {
+        user-select: all;
+    }
 }
 
 .download {
     position: fixed;
     top: 0.75rem;
-    right: 1rem;
+    right: 1.5rem;
 }
 
 @media (display-mode: browser) {
